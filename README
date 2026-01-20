@@ -1,0 +1,11 @@
+# Model Retraining with Parameter Tuning
+This project demonstrates retraining a machine learning model by adjusting training parameters to observe changes in performance.
+
+# Steps
+1. Create and load data 
+2. Model Training
+3. Again retraining model with different parameters
+
+# How to run
+python src/create_data.py
+python src /train.py
